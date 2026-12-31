@@ -14,7 +14,8 @@ namespace pqrs::osx {
 
 class iokit_return final {
 public:
-  iokit_return(IOReturn r) noexcept : return_(r) {
+  iokit_return(IOReturn r) noexcept
+      : return_(r) {
   }
 
   [[nodiscard]] IOReturn get() const noexcept {
